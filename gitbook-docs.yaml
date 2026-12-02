@@ -9,3 +9,9 @@ site:
       default: true
       content:
         directory: ./documentation
+    - type: space
+      key: whitepaper-zh
+      title: 中文白皮书
+      path: whitepaper
+      content:
+        directory: ./whitepaper
