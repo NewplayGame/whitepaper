@@ -4,9 +4,9 @@
 
 ## 产品
 
-- [01 项目定位与市场机会](chapters/project.md)
+- [01 行业规模与 NewPlay 的切入点](chapters/project.md)
 - [02 游戏与玩家账户](chapters/games.md)
-- [03 普莱、创作与社群](chapters/plai.md)
+- [03 普莱 AI Agent 与创作者经济](chapters/plai.md)
 
 ## 经济模型
 
